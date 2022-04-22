@@ -1,3 +1,3 @@
 # 자료구조 정리
-* [배열](https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/Announcements)
-* [스택](https://github.com/DARACK-Computer-Science-Seoultech/Algorithm-Study/wiki/Announcements)
+* [배열](https://github.com/kang9366/Data-Structure/wiki/배열)
+* [스택](https://github.com/kang9366/Data-Structure/wiki/스택)
